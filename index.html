@@ -1,0 +1,457 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mustafa Kemal Atatürk | Bir Liderin Hikâyesi</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b0b0b;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.8;
+}
+
+header {
+    min-height: 90vh;
+    background: linear-gradient(90deg, rgba(0,0,0,.9), rgba(0,0,0,.4)),
+    url('https://upload.wikimedia.org/wikipedia/commons/a/a8/Ataturk1930s.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px 10%;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(0,0,0,.9);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+    border-bottom: 1px solid #b90000;
+}
+
+.logo {
+    color: #e00000;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: red;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 7vw, 80px);
+    color: white;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: #e00000;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-top: 20px;
+    max-width: 650px;
+    color: #ddd;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 13px 30px;
+    background: #c90000;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: white;
+    color: black;
+}
+
+section {
+    padding: 90px 10%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.section-title span {
+    color: #e00000;
+}
+
+.content {
+    max-width: 1000px;
+    margin: auto;
+    color: #ccc;
+    font-size: 17px;
+}
+
+.content p {
+    margin-bottom: 20px;
+}
+
+.red-line {
+    width: 70px;
+    height: 4px;
+    background: #e00000;
+    margin: 15px auto 40px;
+}
+
+.dark {
+    background: #141414;
+}
+
+.quote {
+    background: linear-gradient(135deg, #850000, #1a0000);
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.quote h2 {
+    font-size: 30px;
+    font-style: italic;
+}
+
+.quote p {
+    margin-top: 15px;
+    color: #ddd;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: #1c1c1c;
+    padding: 30px;
+    border-bottom: 3px solid #bd0000;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    background: #252525;
+}
+
+.card h3 {
+    color: #e00000;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #bbb;
+}
+
+footer {
+    background: #050505;
+    text-align: center;
+    padding: 35px 15px;
+    border-top: 2px solid #a90000;
+}
+
+footer h2 {
+    color: #e00000;
+    font-size: 27px;
+}
+
+footer p {
+    color: #777;
+    margin-top: 8px;
+}
+
+@media(max-width: 700px) {
+    nav {
+        flex-direction: column;
+        gap: 8px;
+    }
+    nav a {
+        margin: 0 5px;
+        font-size: 12px;
+    }
+    header {
+        padding-top: 130px;
+    }
+    section {
+        padding: 65px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">ATATÜRK</div>
+    <div>
+        <a href="#hayati">Hayatı</a>
+        <a href="#askerlik">Askerliği</a>
+        <a href="#savas">Kurtuluş Savaşı</a>
+        <a href="#cumhuriyet">Cumhuriyet</a>
+    </div>
+</nav>
+
+<header>
+    <div class="hero">
+        <h1>Mustafa Kemal<br><span>ATATÜRK</span></h1>
+        <p>
+            Bir milletin kaderini değiştiren, bağımsızlığın ve
+            özgürlüğün simgesi olan büyük liderin hayat hikâyesi.
+        </p>
+        <a href="#hayati" class="btn">Hikâyeyi Keşfet ↓</a>
+    </div>
+</header>
+
+<section id="hayati">
+    <h2 class="section-title">Atatürk'ün <span>Hayatı</span></h2>
+    <div class="red-line"></div>
+    <div class="content">
+        <p>
+        Mustafa Kemal Atatürk, 1881 yılında Selanik'te dünyaya geldi.
+        Babası Ali Rıza Efendi, annesi Zübeyde Hanım'dır.
+        Çocukluk yıllarını Selanik'te geçiren Mustafa, küçük yaşlardan
+        itibaren öğrenmeye, araştırmaya ve kendisini geliştirmeye
+        büyük önem verdi.
+        </p>
+
+        <p>
+        İlk eğitimine mahalle mektebinde başladı. Daha sonra
+        Şemsi Efendi Okulu'na geçti. Babasının vefatından sonra
+        bir süre ailesiyle birlikte dayısının çiftliğinde yaşadı.
+        Eğitimine devam etmek isteyen Mustafa, askerî okula
+        girmeye karar verdi.
+        </p>
+
+        <p>
+        Selanik Askerî Rüştiyesi'nde eğitim görürken matematik
+        öğretmeni tarafından kendisine Kemal adı verildi.
+        Daha sonra Manastır Askerî İdadisi'nde öğrenim gördü.
+        İstanbul Harp Okulu'nu ve Harp Akademisi'ni başarıyla
+        tamamlayarak askerlik mesleğine adım attı.
+        </p>
+
+        <p>
+        Mustafa Kemal, hayatı boyunca ülkesinin bağımsızlığı,
+        milletinin refahı ve çağdaşlaşması için çalıştı.
+        Sadece askerî başarılarıyla değil, ileri görüşlülüğü,
+        liderliği ve eğitim konusundaki düşünceleriyle de
+        tarihe geçti.
+        </p>
+    </div>
+</section>
+
+<section id="askerlik" class="dark">
+    <h2 class="section-title">Askerî <span>Hayatı</span></h2>
+    <div class="red-line"></div>
+    <div class="content">
+        <p>
+        Mustafa Kemal, askerlik hayatına Şam'da başladı.
+        Görev yaptığı bölgelerde ülkenin içinde bulunduğu
+        durumu yakından gözlemledi. Vatanın geleceği hakkında
+        düşünceler geliştirdi ve çeşitli görevlerde bulundu.
+        </p>
+
+        <p>
+        1911 yılında Trablusgarp Savaşı'nda görev aldı.
+        Burada yerel halkı örgütleyerek savunma çalışmalarına
+        katıldı. Ardından Balkan Savaşları'nda görev yaptı.
+        </p>
+
+        <p>
+        Birinci Dünya Savaşı sırasında Çanakkale Cephesi'nde
+        gösterdiği başarılarla büyük bir askerî lider olarak
+        tanındı. Özellikle Anafartalar'daki başarısı,
+        onun askerî yeteneklerini ortaya koydu.
+        </p>
+
+        <p>
+        Daha sonra Kafkas ve Suriye cephelerinde görev yaptı.
+        Savaşın ardından Osmanlı Devleti'nin içinde bulunduğu
+        zor duruma karşı ülkenin kurtuluşu için mücadele etmeye
+        karar verdi.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Önemli <span>Başarıları</span></h2>
+    <div class="red-line"></div>
+
+    <div class="cards">
+        <div class="card">
+            <h3>1915 - Çanakkale</h3>
+            <p>Çanakkale Cephesi'nde gösterdiği liderlikle tarihe geçti.</p>
+        </div>
+
+        <div class="card">
+            <h3>1919 - Samsun</h3>
+            <p>19 Mayıs'ta Samsun'a çıkarak Millî Mücadele sürecini başlattı.</p>
+        </div>
+
+        <div class="card">
+            <h3>1921 - Sakarya</h3>
+            <p>Sakarya Meydan Muharebesi'nde Türk ordusunun zaferine liderlik etti.</p>
+        </div>
+
+        <div class="card">
+            <h3>1922 - Büyük Taarruz</h3>
+            <p>Bağımsızlığa giden yolda belirleyici askerî zafer kazanıldı.</p>
+        </div>
+    </div>
+</section>
+
+<section id="savas" class="dark">
+    <h2 class="section-title">Kurtuluş <span>Savaşı</span></h2>
+    <div class="red-line"></div>
+    <div class="content">
+        <p>
+        Birinci Dünya Savaşı'nın sona ermesinden sonra Anadolu'nun
+        çeşitli bölgeleri işgal edilmeye başlandı. Türk milleti,
+        bağımsızlığını kaybetme tehlikesiyle karşı karşıyaydı.
+        </p>
+
+        <p>
+        Mustafa Kemal, 19 Mayıs 1919 tarihinde Samsun'a çıktı.
+        Bu tarih, Millî Mücadele'nin başlangıcı olarak kabul edilir.
+        Ardından Havza ve Amasya'da çalışmalar yürüttü.
+        Amasya Genelgesi ile milletin bağımsızlığını yine milletin
+        azim ve kararının kurtaracağını ifade etti.
+        </p>
+
+        <p>
+        Erzurum ve Sivas kongreleri düzenlendi. Bu kongrelerde
+        vatanın bütünlüğü ve milletin bağımsızlığı konusunda
+        önemli kararlar alındı. 23 Nisan 1920'de Türkiye Büyük
+        Millet Meclisi açıldı.
+        </p>
+
+        <p>
+        Türk milleti, Mustafa Kemal'in önderliğinde bağımsızlık
+        mücadelesini sürdürdü. Sakarya Meydan Muharebesi ve
+        Büyük Taarruz sonucunda işgal güçlerine karşı önemli
+        başarılar elde edildi. Millî Mücadele, Türk milletinin
+        bağımsızlığını kazanmasıyla sonuçlandı.
+        </p>
+    </div>
+</section>
+
+<section id="cumhuriyet">
+    <h2 class="section-title">Cumhuriyet'in <span>İlanı</span></h2>
+    <div class="red-line"></div>
+    <div class="content">
+        <p>
+        Millî Mücadele'nin zaferle sonuçlanmasının ardından
+        Türkiye'nin yönetim şeklinin belirlenmesi için önemli
+        adımlar atıldı. 29 Ekim 1923 tarihinde Cumhuriyet ilan edildi.
+        Mustafa Kemal Atatürk, Türkiye Cumhuriyeti'nin ilk
+        cumhurbaşkanı seçildi.
+        </p>
+
+        <p>
+        Cumhuriyet ile birlikte egemenliğin millete ait olduğu
+        yönetim anlayışı benimsendi. Atatürk, ülkenin çağdaş
+        medeniyetler seviyesine ulaşması için birçok alanda
+        yenilikler gerçekleştirdi.
+        </p>
+    </div>
+</section>
+
+<section class="dark">
+    <h2 class="section-title">Atatürk <span>İnkılapları</span></h2>
+    <div class="red-line"></div>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Hukuk Alanında</h3>
+            <p>Modern hukuk sisteminin oluşturulması için önemli düzenlemeler yapıldı.</p>
+        </div>
+
+        <div class="card">
+            <h3>Eğitim Alanında</h3>
+            <p>Tevhid-i Tedrisat Kanunu ile eğitimde birlik sağlandı. Harf İnkılabı gerçekleştirildi.</p>
+        </div>
+
+        <div class="card">
+            <h3>Ekonomi Alanında</h3>
+            <p>Sanayi, tarım ve ekonomik kalkınma için çalışmalar yapıldı.</p>
+        </div>
+
+        <div class="card">
+            <h3>Toplumsal Alanda</h3>
+            <p>Toplumsal yaşamın çağdaşlaşması için çeşitli yenilikler gerçekleştirildi.</p>
+        </div>
+    </div>
+</section>
+
+<div class="quote">
+    <h2>"Yurtta sulh, cihanda sulh."</h2>
+    <p>Mustafa Kemal Atatürk</p>
+</div>
+
+<section>
+    <h2 class="section-title">Atatürk'ün <span>Mirası</span></h2>
+    <div class="red-line"></div>
+    <div class="content">
+        <p>
+        Mustafa Kemal Atatürk, hayatı boyunca bağımsızlığa,
+        bilime, akla, eğitime ve çağdaşlaşmaya önem verdi.
+        Türk milletinin kendi geleceğini belirleyebilmesi için
+        büyük mücadeleler verdi.
+        </p>
+
+        <p>
+        10 Kasım 1938 tarihinde İstanbul Dolmabahçe Sarayı'nda
+        hayata gözlerini yumdu. Ancak düşünceleri, eserleri
+        ve kurduğu Cumhuriyet yaşamaya devam etti.
+        </p>
+
+        <p>
+        Atatürk'ün mirası yalnızca kazanılan savaşlardan
+        ibaret değildir. Onun en önemli eserlerinden biri,
+        bağımsız ve çağdaş Türkiye Cumhuriyeti'dir.
+        </p>
+    </div>
+</section>
+
+<footer>
+    <h2>🇹🇷 efe.offical</h2>
+    <p>Mustafa Kemal Atatürk'ün anısına hazırlanmıştır.</p>
+    <p>© 2026 | Tüm hakları saklıdır.</p>
+</footer>
+
+</body>
+</html>
